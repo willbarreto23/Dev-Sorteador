@@ -1,4 +1,4 @@
-# 🎲 Sorteia Fácil
+# 🎲 Dev-Sorteador
 
 Um projeto web desenvolvido para realizar **sorteios de números aleatórios** de forma rápida, intuitiva e divertida. O sistema permite configurar intervalos personalizados, sortear múltiplos números, evitar repetições e acompanhar uma animação estilo roleta antes da divulgação do resultado.
 
@@ -45,7 +45,7 @@ Um projeto web desenvolvido para realizar **sorteios de números aleatórios** d
 ## 📂 Estrutura do projeto
 
 ```text
-sorteia-facil/
+  Dev-Sorteador/
 │
 ├── index.html
 ├── style.css
