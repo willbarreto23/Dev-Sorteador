@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Sorteador</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            🎲 Dev Sorteador
+        </div>
+
+        <nav class="menu">
+            <a href="#">Início</a>
+            <a href="#sorteio">Sortear</a>
+            <a href="#historico">Histórico</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Sorteios rápidos, gratuitos e transparentes.</h1>
+
+        <p>
+            Gere números aleatórios para rifas, promoções,
+            bingos e eventos de forma simples e segura.
+        </p>
+    </section>
+
+    <main class="container">
+
+        <!-- CARD DE SORTEIO -->
+        <section class="card-sorteio" id="sorteio">
+
+            <h2>🎲 Sorteador de Números</h2>
+
+            <div class="input-group">
+                <label for="inicio">Número Inicial</label>
+                <input type="number" id="inicio" placeholder="Ex.: 1">
+            </div>
+
+            <div class="input-group">
+                <label for="fim">Número Final</label>
+                <input type="number" id="fim" placeholder="Ex.: 100">
+            </div>
+
+            <div class="input-group">
+                <label for="quantidade">Quantidade de números</label>
+                <input type="number" id="quantidade" value="1" min="1">
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="repetir">
+                <label for="repetir">Não repetir números</label>
+            </div>
+
+            <button id="btn-sortear">
+                🎲 Sortear Agora
+            </button>
+
+        </section>
+
+        <!-- RESULTADO -->
+        <section class="resultado">
+
+            <h3>Resultado do Sorteio</h3>
+
+            <div class="resultado-box">
+                <span id="numero-sorteado">?</span>
+            </div>
+
+            <button id="btn-copiar">
+                📋 Copiar Resultado
+            </button>
+
+        </section>
+
+        <!-- HISTÓRICO -->
+        <section class="historico" id="historico">
+
+            <h2>📜 Últimos Sorteios</h2>
+
+            <ul id="lista-historico">
+                <li>Nenhum sorteio realizado.</li>
+            </ul>
+
+            <button id="btn-limpar-historico">
+                🗑️ Limpar Histórico
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Dev Sorteador • Desenvolvido por Willians Barreto</p>
+    </footer>
+
+    <!-- Biblioteca de Confetes -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- Script do Projeto -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

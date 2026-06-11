@@ -1,0 +1,358 @@
+/* ==========================
+   RESET
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #5e17eb, #7b2ff7);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.menu a:hover {
+    opacity: .8;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero {
+    text-align: center;
+    color: #fff;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ==========================
+   CARD SORTEIO
+========================== */
+
+.card-sorteio {
+    background: #fff;
+    max-width: 520px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 20px 45px rgba(0,0,0,.15);
+}
+
+.card-sorteio h2 {
+    color: #5e17eb;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.input-group input {
+    height: 52px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    padding: 0 15px;
+    font-size: 1rem;
+    transition: .3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #5e17eb;
+    box-shadow: 0 0 10px rgba(94,23,235,.2);
+}
+
+/* ==========================
+   CHECKBOX
+========================== */
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.checkbox-group input {
+    width: 18px;
+    height: 18px;
+}
+
+/* ==========================
+   BOTÕES
+========================== */
+
+#btn-sortear,
+#btn-limpar-historico {
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 14px;
+    background: #5e17eb;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#btn-sortear:hover,
+#btn-limpar-historico:hover {
+    background: #4811c4;
+    transform: translateY(-2px);
+}
+
+#btn-sortear:disabled {
+    opacity: .7;
+    cursor: not-allowed;
+}
+
+#btn-copiar {
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .3s;
+    font-weight: 600;
+}
+
+#btn-copiar:hover {
+    background: #fff;
+    color: #5e17eb;
+}
+
+/* ==========================
+   RESULTADO
+========================== */
+
+.resultado {
+    max-width: 520px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.resultado h3 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.resultado-box {
+    background: #fff;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 20px 45px rgba(0,0,0,.15);
+}
+
+#numero-sorteado {
+    display: inline-block;
+    min-height: 70px;
+    font-size: 4rem;
+    font-weight: 700;
+    color: #5e17eb;
+    transition: transform .2s ease, color .3s ease;
+}
+
+/* ==========================
+   EFEITOS ROLETA
+========================== */
+
+.girando {
+    animation: pulsar .2s infinite alternate;
+}
+
+@keyframes pulsar {
+    from {
+        transform: scale(1);
+        opacity: .8;
+    }
+
+    to {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+}
+
+.resultado-final {
+    animation: destaque .7s ease;
+}
+
+@keyframes destaque {
+    0% {
+        transform: scale(.5);
+        opacity: .3;
+    }
+
+    50% {
+        transform: scale(1.25);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ==========================
+   HISTÓRICO
+========================== */
+
+.historico {
+    max-width: 520px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 20px;
+    color: #fff;
+    background: rgba(255,255,255,.12);
+    backdrop-filter: blur(12px);
+}
+
+.historico h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#lista-historico {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+#lista-historico li {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background: rgba(255,255,255,.15);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    color: rgba(255,255,255,.8);
+}
+
+/* ==========================
+   RESPONSIVIDADE
+========================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .card-sorteio,
+    .resultado,
+    .historico {
+        width: 100%;
+    }
+
+    #numero-sorteado {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .card-sorteio {
+        padding: 25px;
+    }
+
+    .resultado-box {
+        padding: 25px;
+    }
+
+    #numero-sorteado {
+        font-size: 2.4rem;
+    }
+}
